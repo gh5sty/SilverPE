@@ -1,12 +1,13 @@
 <a href="https://fakecrime.bio/sh3d0w ">  
 
 
-<p align="center">
-  <img src="594686325796437949-removebg-preview.png" alt="SilverPE" width="400">
-</p>
+
 <h1 align="center">
 SilverPE
 </h1>
+<p align="center">
+  <img src="594686325796437949-removebg-preview.png" alt="SilverPE" width="400">
+</p>
 </a>
 <p align="center">
 <strong>Windows PE Manual Loader implemented in Rust</strong>
