@@ -4,7 +4,10 @@ SilverPE
 </h1>
 </a>
 <p align="center">
-<strong>Minimal Windows PE Manual Loader implemented in Rust</strong>
+  <img src="594686325796437949-removebg-preview.png" alt="SilverPE" width="400">
+</p>
+<p align="center">
+<strong>Windows PE Manual Loader implemented in Rust</strong>
 </p>
 
 <p align="center">
