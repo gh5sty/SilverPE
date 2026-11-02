@@ -28,8 +28,8 @@ const DESCRIPTION: &str = "Author: Sh3d0w\nGitHub: https://github.com/hvns1414/S
 const HELP: &str = "Usage:
 \tSilverPE.exe --x86 <FilePath>
 \tSilverPE.exe --x64 <FilePath> [--stealth]
-\tSilverPE.exe --herpaderp <target.exe> <payload.exe>
-\tSilverPE.exe --ghost <target.exe> <payload.exe>
+\tSilverPE.exe --herpaderp <FilePath> <payload.exe>
+\tSilverPE.exe --ghost <FilePath> <payload.exe>
 \tSilverPE.exe --fighter
 \tSilverPE.exe --help
 
