@@ -195,7 +195,7 @@ flowchart TD
    ```
 2. Install dependencies / build:
    ```
-   .\buils.bat
+   .\buils.ps1
    ```
 3. Run 1:
    ```
