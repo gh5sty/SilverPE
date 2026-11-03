@@ -1,4 +1,4 @@
-<img width="740" height="478" alt="image" src="https://github.com/user-attachments/assets/4076effc-7174-427c-aa76-e70e7c20fc85" /><a href="https://fakecrime.bio/sh3d0w">  
+<a href="https://fakecrime.bio/sh3d0w">  
 <h1 align="center">
 SilverPE
 </h1>
