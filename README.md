@@ -317,9 +317,9 @@ SilverPE_x64.exe --x64 <pe> --stealth
 SilverPE_x64.exe --x64 <pe> --stealth --Unhook
 SilverPE_x64.exe --x64 <pe> --stealth --Indirect
 SilverPE_x64.exe --x64 <pe> --stealth --Unhook --Indirect
-SilverPE_x64.exe --herpaderp <target.exe> <payload.exe>
-SilverPE_x64.exe --ghost     <target.exe> <payload.exe>
-SilverPE_x64.exe -p3         <target.exe> <shellcode.bin>
+SilverPE_x64.exe --herpaderp <FilePath> <payload.exe/.bin/.dll>
+SilverPE_x64.exe --ghost     <FilePath> <payload.exe/.bin/.dll>
+SilverPE_x64.exe -p3         <FilePath> <payload.exe/.bin/.dll>
 SilverPE_x64.exe --help
 SilverPE_x64.exe --fighter
 ```
