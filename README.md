@@ -1,4 +1,4 @@
-<a href="https://fakecrime.bio/sh3d0w">  
+<img width="740" height="478" alt="image" src="https://github.com/user-attachments/assets/4076effc-7174-427c-aa76-e70e7c20fc85" /><a href="https://fakecrime.bio/sh3d0w">  
 <h1 align="center">
 SilverPE
 </h1>
@@ -348,10 +348,20 @@ SilverPE_x64.exe --fighter
     <img src="3.PNG" width=800>
 </p>
 
+
 ##  Errors
 
 <p align="center">
     <img src="2.PNG" width=800>
+</p>
+<p align="center">
+    <img src="err_file_not_file_found.png" width=800>
+</p>
+<p align="center">
+    <img src="err_stealth_fallback.png" width=800>
+</p>
+<p align="center">
+    <img src="err_wrong_arch.png" width=800>
 </p>
 
 ##  License
